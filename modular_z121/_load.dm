@@ -31,6 +31,9 @@
 #include "changelog/entries.dm"
 #include "changelog/changelog.dm"
 #include "ooc/examine_text.dm"
+//鼠木修改 LOOC气泡
+#include "ooc/looc_typing_indicator.dm"
+//鼠木修改 LOOC气泡结束
 #include "jobs/arcane_archer.dm"
 #include "jobs/battle_maid.dm"
 #include "jobs/musketeer.dm"
@@ -399,3 +402,10 @@
 #include "guide_browser/guide_browser.dm"
 #include "guide_browser/guide_catalog_admin.dm"
 #include "kaiser_wilhelm/fortress.dm"
+// 乳穴（Milk hole）ERP 动作：角色拥有乳房器官且双方开启 extreme_erp 时，ERP 面板新增
+// 插入/双屌/骑乘/手指/自慰/吸吮/强制插入等动作。动作由 typesof(/datum/sex_action) 自动注册。
+#include "sex/breast_hole_actions.dm"
+// 乳穴 × 玩具/尾口互动：手持或腰带假阳具插入乳穴、尾巴插入乳穴、尾口吸吮乳穴。
+#include "sex/breast_hole_toys.dm"
+#include "sex/breast_hole_tailmaw.dm"
+#include "emote/emote.dm"
